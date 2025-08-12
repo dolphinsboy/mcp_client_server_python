@@ -134,8 +134,16 @@ Query: Are there any weather alerts in California?
 - 其他兼容端点
 
 
-### dify MCP
+### Dify MCP
+
+#### Dify 配置MCP
 <img width="2776" height="1184" alt="image" src="https://github.com/user-attachments/assets/579317ed-dfb6-4790-aa5f-c260bedf9e64" />
+
+#### Dify Agent使用MCP
+**仅演示Agent调用MCP**
+<img width="1893" height="849" alt="image" src="https://github.com/user-attachments/assets/3c531de6-5075-4e10-b350-266ac41428f0" />
+<img width="1890" height="847" alt="image" src="https://github.com/user-attachments/assets/f2292ab2-4416-437c-8217-7b34dc355ac6" />
+
 
 
 ## 许可证
